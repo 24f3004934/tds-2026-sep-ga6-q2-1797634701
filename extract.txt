@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Fetch chart data from the exam URL provided dynamically.
+2. Parse the line chart data containing 12 date codes and respective revenue values.
+3. Output a valid JSON format containing the assignment ID and a dictionary mapping date codes to whole-dollar integers.
+4. Commit report.json, README.md, and extract.txt to the repository.
